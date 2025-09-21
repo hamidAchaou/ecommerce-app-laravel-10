@@ -47,9 +47,11 @@
                     @endphp
 
                     @foreach ($heroImages as $image)
-                        <img src="{{ asset('assets/images/' . $image['src']) }}" alt="{{ $image['alt'] }}" loading="lazy"
+                        <img src="{{ asset('assets/images/' . $image['src']) }}" alt="{{ $image['alt'] }}" width="400"
+                            height="300" loading="lazy" decoding="async"
                             class="rounded-xl shadow-lg object-cover w-full h-40 sm:h-48 md:h-56">
                     @endforeach
+
                 </div>
             </div>
 

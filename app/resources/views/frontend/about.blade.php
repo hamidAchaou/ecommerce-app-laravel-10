@@ -31,9 +31,12 @@
 
             {{-- Right Image --}}
             <div class="lg:w-1/2 mt-8 lg:mt-0">
-                <img src="{{ asset('assets/images/moroccan-crafts_moroccan-tapestry.webp') }}" 
-                     alt="Moroccan artisans working on traditional crafts" 
+                <img 
+                     src="{{ asset('assets/images/moroccan-crafts_moroccan-tapestry.webp') }}" 
+                     alt="Moroccan artisans working on traditional crafts – weaving and pottery" 
+                     width="600" height="400"
                      loading="lazy" 
+                     decoding="async"
                      class="rounded-xl shadow-lg object-cover w-full h-80 sm:h-96 border-4 border-morocco-yellow">
             </div>
         </div>
@@ -55,19 +58,32 @@
             <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-3">
                 
                 <div class="card p-6 text-center shadow-lg rounded-xl border-t-4 border-morocco-red">
-                    <i class="fas fa-landmark text-4xl text-morocco-red mb-4"></i>
+                    <svg class="w-10 h-10 text-morocco-red mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M3 21h18v-2H3v2zM12 2L1 9l1.45 1.35L5 9.25V19h14V9.25l2.55 1.1L23 9 12 2z"/>
+                    </svg>
                     <h3 class="text-xl font-semibold text-gray-900">Preserving Heritage</h3>
                     <p class="mt-2 text-gray-600">Every craft embodies centuries of Moroccan artistry, passed down from generation to generation.</p>
                 </div>
 
                 <div class="card p-6 text-center shadow-lg rounded-xl border-t-4 border-morocco-green">
-                    <i class="fas fa-hands text-4xl text-morocco-green mb-4"></i>
+                    <svg class="w-10 h-10 text-morocco-green mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+                                 4.42 3 7.5 3c1.74 0 3.41.81 
+                                 4.5 2.09C13.09 3.81 14.76 3 
+                                 16.5 3 19.58 3 22 5.42 22 
+                                 8.5c0 3.78-3.4 6.86-8.55 
+                                 11.54L12 21.35z"/>
+                    </svg>
                     <h3 class="text-xl font-semibold text-gray-900">Authentic Craftsmanship</h3>
                     <p class="mt-2 text-gray-600">Our artisans use traditional methods to create unique, one-of-a-kind pieces.</p>
                 </div>
 
                 <div class="card p-6 text-center shadow-lg rounded-xl border-t-4 border-morocco-yellow">
-                    <i class="fas fa-leaf text-4xl text-morocco-yellow mb-4"></i>
+                    <svg class="w-10 h-10 text-morocco-yellow mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2a9.99 9.99 0 00-10 
+                                 10c0 5.52 4.48 10 10 10s10-4.48 
+                                 10-10c0-5.52-4.48-10-10-10z"/>
+                    </svg>
                     <h3 class="text-xl font-semibold text-gray-900">Sustainable Practices</h3>
                     <p class="mt-2 text-gray-600">We support eco-friendly production and empower local communities.</p>
                 </div>
@@ -82,7 +98,10 @@
             
             <div class="space-y-12">
                 <div class="flex flex-col lg:flex-row lg:items-center gap-8">
-                    <img src="{{ asset('assets/images/Whisk_1cff5806f3.webp') }}" alt="Moroccan pottery making" 
+                    <img src="{{ asset('assets/images/Whisk_1cff5806f3.webp') }}" 
+                         alt="Traditional Moroccan pottery making" 
+                         width="600" height="300"
+                         loading="lazy" decoding="async"
                          class="rounded-lg shadow-md w-full lg:w-1/2 h-64 object-cover border-2 border-morocco-blue">
                     <div class="lg:w-1/2">
                         <h3 class="text-2xl font-semibold text-morocco-blue">Rooted in Tradition</h3>
@@ -91,7 +110,10 @@
                 </div>
                 
                 <div class="flex flex-col lg:flex-row-reverse lg:items-center gap-8">
-                    <img src="{{ asset('assets/images/Moroccan-weaving.jpg') }}" alt="Moroccan weaving" 
+                    <img src="{{ asset('assets/images/Moroccan-weaving.jpg') }}" 
+                         alt="Moroccan woman weaving tapestry" 
+                         width="600" height="300"
+                         loading="lazy" decoding="async"
                          class="rounded-lg shadow-md w-full lg:w-1/2 h-64 object-cover border-2 border-morocco-green">
                     <div class="lg:w-1/2">
                         <h3 class="text-2xl font-semibold text-morocco-green">Empowering Artisans</h3>

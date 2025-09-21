@@ -27,21 +27,6 @@ class CategorySeeder extends Seeder
             'Tadelakt'                        => $basePath . 'Tadelakt.webp',
         ];
 
-        // $defaultImages = [
-        //     'Traditional Industry in Morocco' => $basePath . 'Traditional Industry in Morocco.png',
-        //     'Textiles & Weaving'              => $basePath . 'Textiles & Weaving.png',
-        //     'Leatherwork'                     => $basePath . 'Leatherwork.png',
-        //     'Woodwork'                        => $basePath . 'Woodwork.png',
-        //     'Metalwork'                       => $basePath . 'Metalwork.png',
-        //     'Pottery & Ceramics'              => $basePath . 'Pottery & Ceramics.png',
-        //     'Zellige & Plaster'               => $basePath . 'Zellige & Plaster.png',
-        //     'Jewelry & Accessories'           => $basePath . 'Jewelry & Accessories.png',
-        //     'Traditional Clothing'            => $basePath . 'Traditional Clothing.png',
-        //     'Basketry'                        => $basePath . 'Basketry.png',
-        //     'Musical Instruments'             => $basePath . 'Musical Instruments.png',
-        //     'Tadelakt'                        => $basePath . 'Tadelakt.png',
-        // ];
-
         $descriptions = [
             'Traditional Industry in Morocco' => 'Moroccan craftsmanship is a reflection of centuries of heritage, blending Amazigh, Arab, and Andalusian traditions in artisanal work across the country.',
             'Textiles & Weaving'              => 'Handwoven textiles such as carpets, jellabas, and caftans are crafted with ancestral techniques, especially in regions like Fez, Rabat, and the Atlas Mountains.',

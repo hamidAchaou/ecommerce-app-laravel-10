@@ -6,8 +6,15 @@
     <div class="aspect-w-3 aspect-h-2 bg-gray-200 sm:aspect-none sm:h-64">
         <img 
             src="{{ $category->image ?? asset('assets/images/placeholder.png') }}" 
-            alt="{{ $category->name ?? 'Moroccan handcrafted product category' }}" 
+            alt="{{ $category->name ? $category->name . ' – Moroccan handcrafted category' : 'Moroccan handcrafted product category' }}" 
+            width="400" height="300"
             loading="lazy"
+            decoding="async"
+            srcset="
+                {{ $category->image ?? asset('assets/images/placeholder.png') }} 400w,
+                {{ $category->image ?? asset('assets/images/placeholder.png') }} 800w
+            "
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             class="w-full h-40 sm:h-48 md:h-56 lg:h-64 object-center object-cover transition duration-300 ease-in-out group-hover:scale-105"
         >
     </div>
