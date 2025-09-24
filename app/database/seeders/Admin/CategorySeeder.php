@@ -21,10 +21,9 @@ class CategorySeeder extends Seeder
             'Pottery & Ceramics'              => $basePath . 'Pottery & Ceramics-morocco.webp',
             'Zellige & Plaster'               => $basePath . 'Zellige & Plaster.webp',
             'Jewelry & Accessories'           => $basePath . 'Jewelry & Accessories.webp',
-            'Traditional Clothing'            => $basePath . 'Traditional Clothing.webp',
+            'Traditional Clothing'            => $basePath . 'Traditional Clothing.png',
             'Basketry'                        => $basePath . 'Basketry.webp',
             'Musical Instruments'             => $basePath . 'Musical Instruments.webp',
-            'Tadelakt'                        => $basePath . 'Tadelakt.webp',
         ];
 
         $descriptions = [
@@ -38,9 +37,7 @@ class CategorySeeder extends Seeder
             'Jewelry & Accessories'           => 'Traditional Amazigh silver jewelry, coral, amber, and gold accessories represent Morocco’s diverse cultural identity and craftsmanship.',
             'Traditional Clothing'            => 'Moroccan clothing includes caftans, takchitas, and djellabas, often handmade with embroidery, beads, and luxurious fabrics.',
             'Basketry'                        => 'Woven from palm leaves, alfa grass, or reeds, Moroccan basketry includes storage baskets, mats, and decorative pieces found in rural souks.',
-            'Musical Instruments'             => 'Traditional instruments such as the oud, bendir, guembri, and drums are central to Moroccan Gnawa, Amazigh, and Andalusian music.',
-            'Tadelakt'                        => 'A traditional lime plaster technique used for smooth, waterproof surfaces in hammams and riads, giving walls a unique, elegant finish.',
-        ];
+            'Musical Instruments'             => 'Traditional instruments such as the oud, bendir, guembri, and drums are central to Moroccan Gnawa, Amazigh, and Andalusian music.',        ];
 
         // Parent Category
         $parent = Category::updateOrCreate(
@@ -66,7 +63,6 @@ class CategorySeeder extends Seeder
             'Traditional Clothing',
             'Basketry',
             'Musical Instruments',
-            'Tadelakt',
         ];
 
         foreach ($subCategories as $childName) {
