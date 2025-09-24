@@ -79,6 +79,7 @@ cd moroccan-crafts-ecommerce
 ```
 Install dependencies:
 ```bash
+cd app
 composer install
 npm install
 ```
@@ -87,12 +88,14 @@ Set up environment:
 cp .env.example .env
 php artisan key:generate
 ```
-Configure .env with:
+. Configure .env with:
 
-Database connection
-
-Stripe keys (STRIPE_KEY, STRIPE_SECRET, STRIPE_WEBHOOK_SECRET)
-
+. Stripe keys
+```bash
+STRIPE_KEY=pk_test_xxxxxxxxxxxxxxxxxxxxx
+STRIPE_SECRET=sk_test_xxxxxxxxxxxxxxxxxxxxx
+STRIPE_WEBHOOK_SECRET=whsec_xxxxxxxxxxxxxxxxxxxxx
+```
 Run migrations & seeders:
 ```bash
 php artisan migrate --seed
@@ -104,8 +107,6 @@ npm run dev
 ```
 
 ## 📸 Screenshots
-
-_Add your real screenshots here_  
 
 ### 🏠 Home Page  
 ![Home Page](./docs/screenshots/home.png)  

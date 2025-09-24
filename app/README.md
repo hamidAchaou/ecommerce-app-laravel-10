@@ -1,24 +1,50 @@
-# autorization Spatie
+# 🚀 Getting Started with Laravel App
 
-1. create Projects
+## Installation
+
+
+Clone the repo:
+
 ```bash
-composer create-project "laravel/laravel:^10.0" spatieDashboard-app
+git clone https://github.com/hamidAchaou/ecommerce-app-laravel-10.git
+cd moroccan-crafts-ecommerce
 ```
-
-2. install spatie :
+Install dependencies:
 ```bash
-composer require spatie/laravel-permission
+cd app
+composer install
+npm install
 ```
+Set up environment:
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+. Configure .env with:
 
-🟦 4. 🧭 الموديولات الرئيسية في لوحة التحكم
-الموديول	الوصف
-Utilisateurs	إدارة المستخدمين، الأدوار، الصلاحيات
-Produits	CRUD المنتجات
-Catégories	تصنيفات المنتجات
-Commandes	إدارة الطلبات
-Clients	العملاء
-Statistiques	Dashboard للأرقام والإحصائيات
-Paiements	تتبع المدفوعات
-Paramètres	إعدادات الموقع أو المتجر
+. Stripe keys
+```bash
+STRIPE_KEY=pk_test_xxxxxxxxxxxxxxxxxxxxx
+STRIPE_SECRET=sk_test_xxxxxxxxxxxxxxxxxxxxx
+STRIPE_WEBHOOK_SECRET=whsec_xxxxxxxxxxxxxxxxxxxxx
+```
+Run migrations & seeders:
+```bash
+php artisan migrate --seed
+```
+Start development servers:
+```bash
+php artisan serve
+npm run dev
+```an serve
+```
+Useful Commands
 
-php artisan vendor:publish --tag=laravel-pagination
+```bash
+php artisan migrate:fresh --seed → Reset DB with seeders
+
+php artisan storage:link → Link storage
+
+php artisan test → Run tests
+
+```
